@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build output
+bin/
+obj/
+build/
+dist/
+out/
+target/
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Editors and OS
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
