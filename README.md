@@ -133,7 +133,3 @@ To render a single test frame to a PNG (no window):
 ## Privacy
 
 KeyBuddy does not save your keystrokes and does not use the network. It writes only its settings file and your custom avatar and its rig marks (if you pick one), plus one registry entry if you turn on "Start with Windows".
-
-## License
-
-[MIT](LICENSE)
